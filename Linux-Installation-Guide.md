@@ -31,7 +31,7 @@ If you ever want to uninstall qView, navigate to the same folder and run
 
 #### When uninstalling, I see errors about failing to remove non-empty directories
 
-This is actually normal, and is no cause for concern.
+This is actually perfectly normal, and is caused by the way qmake generates the Makefile. This should be ignored.
 
 
 #### I see some errors while building along the lines of "nullptr was not declared", "only available with c++11", and "no member named 'setTabletTracking'".
