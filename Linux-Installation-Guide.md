@@ -8,17 +8,17 @@ To build qView, you will need the following things basically:
 * make
 * g++
 * openssl
-* qt5 5.9 or newer
-* qmake if it's not included with qt
-* qtsvg addon
+* qmake
+* Qt5 >= 5.9.0
+* QtSVG addon
 
 Under Debian-based distros such as Ubuntu, that typically equates to the following packages:
 * build-essential
+* openssl
 * qt5-default
 * libqt5svg5-dev
-* openssl
 
-For the lazy: `sudo apt install build-essential qt5-default libqt5svg5-dev openssl`
+For the lazy: `sudo apt install build-essential openssl qt5-default libqt5svg5-dev`
 
 ## Build
 Navigate to the folder containing the .pro file and run 
