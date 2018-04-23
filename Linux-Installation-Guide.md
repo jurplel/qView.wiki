@@ -7,6 +7,7 @@ Download qView by clicking the "Source code (tar.gz) or (zip)" button and subseq
 To build qView, you will need the following things basically:
 * make
 * g++
+* openssl
 * qt5 5.9 or newer
 * qmake if it's not included with qt
 * qtsvg addon
@@ -15,8 +16,9 @@ Under Debian-based distros such as Ubuntu, that typically equates to the followi
 * build-essential
 * qt5-default
 * libqt5svg5-dev
+* openssl
 
-For the lazy: `sudo apt install build-essential qt5-default libqt5svg5-dev`
+For the lazy: `sudo apt install build-essential qt5-default libqt5svg5-dev openssl`
 
 ## Build
 Navigate to the folder containing the .pro file and run 
@@ -37,10 +39,6 @@ This is actually perfectly normal, and is caused by the way qmake generates the 
 #### I see some errors while building along the lines of "nullptr was not declared", "only available with c++11", and "no member named 'setTabletTracking'".
 
 Your Qt version is older than 5.9, the minimum version for qView.
-
-#### The icon does not appear properly or multiple applications appear
-
-This is caused by a linux-specific bug in qView 0.4 and is already fixed in 0.5 alphas
 
 #### qmake: command not found
 
