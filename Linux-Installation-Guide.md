@@ -9,7 +9,7 @@ To build qView, you will need the following things basically:
 * g++
 * openssl
 * qmake
-* Qt5 >= 5.9.0
+* Qt5 5.9 or later
 * QtSVG addon
 
 Under Debian-based distros such as Ubuntu, that typically equates to the following packages:
