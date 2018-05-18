@@ -5,20 +5,20 @@ To install qView on a Linux computer as of now, you will have to build it from s
 Download qView by clicking the "Source code (tar.gz) or (zip)" button and subsequently extract it.
 
 To build qView, you will need the following things basically:
-* make
-* g++
+* basic build tools such as make, gcc, and g++
 * openssl
-* qmake
 * Qt5 5.9 or later
-* QtSVG addon
+* Qt SVG addon
+* Qt Image Formats addon
 
 Under Debian-based distros such as Ubuntu, that typically equates to the following packages:
 * build-essential
 * openssl
 * qt5-default
 * libqt5svg5-dev
+* qt5-image-formats-plugins
 
-For the lazy: `sudo apt install build-essential openssl qt5-default libqt5svg5-dev`
+For the lazy: `sudo apt install build-essential openssl qt5-default libqt5svg5-dev qt5-image-formats-plugins`
 
 ## Build
 Navigate to the folder containing the .pro file and run 
