@@ -12,6 +12,8 @@
 3. In the bottom "System variables" pane, select "Path" and click "Edit..."
 4. Click "New" and add your QtCreator bin folder (Default `C:\Qt\Tools\QtCreator\bin`)
 
+**Please ensure that Perl and Python are in your path as well!**
+
 For this guide, you should use one of the following
 
 **64-bit:** `x64 Native Tools Command Prompt for VS 20XX`
