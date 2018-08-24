@@ -1,7 +1,8 @@
 # Prerequisites
 ### Downloads
 * [Git for windows](https://git-scm.com/downloads)
-* Perl (Try [ActivePerl](https://www.activestate.com/activeperl/downloads) or [Strawberry Perl](http://strawberryperl.com/))
+* Perl (I recommend [ActivePerl](https://www.activestate.com/activeperl/downloads))
+* [Python](https://www.python.org/downloads/)
 * Qt Sources (get through the maintenance tool [here](https://www.qt.io/download))
 * MSVC++ (get through [Visual Studio Installer](https://visualstudio.microsoft.com/vs/))
 
