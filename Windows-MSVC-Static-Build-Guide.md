@@ -81,6 +81,8 @@ There are a few things to change here, so pay attention.
 
 `configure -prefix C:\Qt\<YOUR_QT_VERSION>\Static_<ARCH> -platform win32-msvc -release -static -ltcg -nomake examples -nomake tools -nomake tests -openssl-linked OPENSSL_LIBS="-llibssl -llibcrypto" -I <OPENSSL_DIR>\include  -L <OPENSL_DIR>\lib`
 
+Select your license and agree to the terms, and make sure OpenSSL was linked properly
+
 If configuring fails for some reason, make sure to run `git clean -dfx` to remove all old configuration files before trying again
 ### Build Qt
 
