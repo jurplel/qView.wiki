@@ -3,8 +3,7 @@
 * [Git for windows](https://git-scm.com/downloads)
 * Perl (I recommend [ActivePerl](https://www.activestate.com/activeperl/downloads))
 * [Python](https://www.python.org/downloads/)
-* Qt Sources (get through the maintenance tool [here](https://www.qt.io/download))
-* MSVC++ (get through [Visual Studio Installer](https://visualstudio.microsoft.com/vs/))
+* VC++ core desktop features and tools (get through [Visual Studio Installer](https://visualstudio.microsoft.com/vs/))
 
 ### Add jom to path
 1. Search for "Edit the system environment variables"
@@ -19,6 +18,7 @@ For this guide, you should use one of the following
 **64-bit:** `x64 Native Tools Command Prompt for VS 20XX`
 
 **32-bit:** `x86 Native Tools Command Prompt for VS 20XX`
+
 # OpenSSL
 
 ### Get OpenSSL
@@ -57,22 +57,40 @@ Install OpenSSL
 
 `nmake install`
 # Qt
-You should already have Qt Sources downloaded per the prerequisites, so navigate to your Qt source folder (default `C:\Qt\<YOUR_QT_VERSION>\Src`)
-#### Configure Qt
+### Get Qt sources
+
+First, get the Qt source code through git
+
+`git clone https://github.com/qt/qt5.git`
+
+And switch to the latest stable branch (as of the time of writing, it is `5.11.1`)
+
+*Replace `<LATEST_STABLE_BRANCH>` with the latest stable branch*
+
+`git checkout <LATEST_STABLE_BRANCH>`
+
+Next, fetch the actual files for each Qt module (big download)
+
+`perl init-repository`
+### Configure Qt
 There are a few things to change here, so pay attention.
 
 * `-prefix` is the folder for the build, if you want to use my structure, replace <YOUR_QT_VERSION> with your version and <ARCH> with "x64" or "x86"
 * Replace `<OPENSSL_DIR>` with the directory of the openssl you built previously
 * If using `OpenSSL < 1.1.0`, change `-llibssl -llibcrypto` to `-llibeay32 -lssleay32`.
 
-`configure -prefix C:\Qt\<YOUR_QT_VERSION>\Static_<ARCH> -platform win32-msvc -release -opensource -confirm-license -static -ltcg -nomake examples -nomake tools -nomake tests -openssl-linked OPENSSL_LIBS="-llibssl -llibcrypto" -I <OPENSSL_DIR>\include  -L <OPENSL_DIR>\lib`
-#### Build Qt
+`configure -prefix C:\Qt\<YOUR_QT_VERSION>\Static_<ARCH> -platform win32-msvc -release -static -ltcg -nomake examples -nomake tools -nomake tests -openssl-linked OPENSSL_LIBS="-llibssl -llibcrypto" -I <OPENSSL_DIR>\include  -L <OPENSL_DIR>\lib`
+
+If configuring fails for some reason, make sure to run `git clean -dfx` to remove all old configuration files before trying again
+### Build Qt
 
 If you built before already, clean old files before building again
 
 `jom clean`
 
 Build Qt statically using jom (replace # with processor's thread count) (this will take a very long time)
+
+*The architecture of the Qt you build is the same as your Native Tools Command Prompt*
 
 `jom -j #`
 
