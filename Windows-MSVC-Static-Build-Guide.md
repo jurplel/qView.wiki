@@ -65,7 +65,7 @@ There are a few things to change here, so pay attention.
 * Replace `<OPENSSL_DIR>` with the directory of the openssl you built previously
 * If using `OpenSSL < 1.1.0`, change `-llibssl -llibcrypto` to `-llibeay32 -lssleay32`.
 
-`configure -prefix C:\Qt\<YOUR_QT_VERSION>\Static_<ARCH> -platform win32-msvc -release -opensource -confirm-license -static -ltcg -nomake examples -nomake tools -openssl-linked OPENSSL_LIBS="-llibssl -llibcrypto" -I <OPENSSL_DIR>\include  -L <OPENSL_DIR>\lib`
+`configure -prefix C:\Qt\<YOUR_QT_VERSION>\Static_<ARCH> -platform win32-msvc -release -opensource -confirm-license -static -ltcg -nomake examples -nomake tools -nomake tests -openssl-linked OPENSSL_LIBS="-llibssl -llibcrypto" -I <OPENSSL_DIR>\include  -L <OPENSL_DIR>\lib`
 #### Build Qt
 
 If you built before already, clean old files before building again
