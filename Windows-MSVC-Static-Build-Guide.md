@@ -75,7 +75,7 @@ Next, fetch the actual files for each Qt module (big download)
 ### Configure Qt
 There are a few things to change here, so pay attention.
 
-* `-prefix` is the folder for the build, if you want to use my structure, replace <YOUR_QT_VERSION> with your version and <ARCH> with "x64" or "x86"
+* `-prefix` is the folder for the build, if you want to use my structure, replace `<YOUR_QT_VERSION>` with your version and `<ARCH>` with "x64" or "x86"
 * Replace `<OPENSSL_DIR>` with the directory of the openssl you built previously
 * If using `OpenSSL < 1.1.0`, change `-llibssl -llibcrypto` to `-llibeay32 -lssleay32`.
 
@@ -83,7 +83,7 @@ There are a few things to change here, so pay attention.
 
 Select your license and agree to the terms, and make sure OpenSSL was linked properly
 
-If configuring fails for some reason, make sure to run `git clean -dfx` to remove all old configuration files before trying again
+If you want to run the configure command again (including if it fails), make sure to run `git submodule foreach --recursive "git clean -dfx"` to remove all old files.
 ### Build Qt
 
 If you built before already, clean old files before building again
