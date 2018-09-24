@@ -1,5 +1,5 @@
 ## Introduction
-To install qView on a Linux computer as of now, you will have to build it from source (don't worry, it's easier than it sounds).
+This is a guide for how to build qView from source and install it on your Linux computer. (don't worry, it's easier than it sounds).
 
 ## Dependencies
 Download qView by clicking the "Source code (tar.gz) or (zip)" button and subsequently extract it.
@@ -44,16 +44,14 @@ Your Qt version is older than 5.9, the minimum version for qView.
 
 qmake is not in your "PATH" variable. That's okay, we can work around that.
 
+First, try using qmake-qt5, and if that doesn't work, you'll have to find it
+
 Run `sudo find / -name 'qmake'` to find your qmake binary.
 
 If you can't find anything, then you don't have qmake installed.
 If you found qmake, it's now the simple matter of using it directly.
 
-
-My Fedora 27 test machine houses qmake at `/usr/lib/qt5/qmake`, for example. We can use this in the command from above:
-
-
-`/usr/lib/qt5/qmake && make && sudo make install`
+`/your/qmake/location/qmake && make && sudo make install`
 
 
-Just replace the `/usr/lib/qt5/qmake` with the location of your qmake!
+Just replace the `/your/qmake/location/qmake` with the location of your qmake!
