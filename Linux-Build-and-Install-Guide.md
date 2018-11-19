@@ -2,7 +2,8 @@
 This is a guide for how to build qView from source and install it on your Linux computer. (don't worry, it's easier than it sounds).
 
 ## Dependencies
-Download qView by clicking the "Source code (tar.gz) or (zip)" button and subsequently extract it.
+Download qView by clicking the "Source tarball" button on the website or the tar.gz download from the latest release on Github (Not the "source code").
+After downloading it, extract it.
 
 To build qView, you will need the following things basically:
 * basic build tools such as make, gcc, and g++
