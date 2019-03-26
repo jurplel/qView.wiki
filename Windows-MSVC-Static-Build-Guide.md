@@ -14,7 +14,7 @@
 5. Click "New" and add your NASM folder to the path
 6. Click "New" and add your Python27 folder to the path
 
-**Please ensure that Perl and Python are in your path as well!**
+**Please ensure that Perl is in your path as well!**
 
 For this guide, you should use one of the following
 
