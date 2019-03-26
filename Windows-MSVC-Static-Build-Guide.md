@@ -29,7 +29,7 @@ To start, get the latest stable OpenSSL source through git
 
 `git clone https://github.com/openssl/openssl.git`
 
-And switch to the latest stable release (as of the time of writing, it is `OpenSSL_1_1_0j`)
+And switch to your desired release
 
 `git checkout tags/OpenSSL_1_1_0j`
 
