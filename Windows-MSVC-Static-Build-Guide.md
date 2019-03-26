@@ -2,16 +2,17 @@
 ### Downloads
 * [Git for windows](https://git-scm.com/downloads)
 * Perl (I recommend [ActivePerl](https://www.activestate.com/activeperl/downloads))
-* [Python](https://www.python.org/downloads/)
+* [Python 2](https://www.python.org/downloads/)
 * VC++ core desktop features and tools (get through [Visual Studio Installer](https://visualstudio.microsoft.com/vs/))
 * [NASM](https://www.nasm.us/)
 
-### Add jom and nasm to path
+### Add jom,nasm, and python to path
 1. Search for "Edit the system environment variables"
 2. Click "Environment Variables..." at the bottom right
 3. In the bottom "System variables" pane, select "Path" and click "Edit..."
 4. Click "New" and add your QtCreator bin folder (Default `C:\Qt\Tools\QtCreator\bin`)
 5. Click "New" and add your NASM folder to the path
+6. Click "New" and add your Python27 folder to the path
 
 **Please ensure that Perl and Python are in your path as well!**
 
