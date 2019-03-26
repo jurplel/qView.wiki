@@ -4,12 +4,14 @@
 * Perl (I recommend [ActivePerl](https://www.activestate.com/activeperl/downloads))
 * [Python](https://www.python.org/downloads/)
 * VC++ core desktop features and tools (get through [Visual Studio Installer](https://visualstudio.microsoft.com/vs/))
+* [NASM](https://www.nasm.us/)
 
-### Add jom to path
+### Add jom and nasm to path
 1. Search for "Edit the system environment variables"
 2. Click "Environment Variables..." at the bottom right
 3. In the bottom "System variables" pane, select "Path" and click "Edit..."
 4. Click "New" and add your QtCreator bin folder (Default `C:\Qt\Tools\QtCreator\bin`)
+5. Click "New" and add your NASM folder to the path
 
 **Please ensure that Perl and Python are in your path as well!**
 
@@ -61,11 +63,9 @@ First, get the Qt source code through git
 
 `git clone https://github.com/qt/qt5.git`
 
-And switch to the latest stable branch (as of the time of writing, it is `5.11.1`)
+And switch to the desired version tag
 
-*Replace `<LATEST_STABLE_BRANCH>` with the latest stable branch*
-
-`git checkout <LATEST_STABLE_BRANCH>`
+`git checkout tags/v5.11.3`
 
 Next, fetch the actual files for each Qt module (big download)
 
