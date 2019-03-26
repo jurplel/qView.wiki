@@ -27,11 +27,9 @@ To start, get the latest stable OpenSSL source through git
 
 `git clone https://github.com/openssl/openssl.git`
 
-And switch to the latest stable branch (as of the time of writing, it is `OpenSSL_1_1_0-stable`)
+And switch to the latest stable release (as of the time of writing, it is `OpenSSL_1_1_0j`)
 
-*Replace `<LATEST_STABLE_BRANCH>` with the latest stable branch*
-
-`git checkout <LATEST_STABLE_BRANCH>`
+`git checkout tags/OpenSSL_1_1_0j`
 
 ### Configure OpenSSL
 
