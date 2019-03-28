@@ -2,7 +2,7 @@
 ### Downloads
 * [Git for windows](https://git-scm.com/downloads)
 * Perl (I recommend [ActivePerl](https://www.activestate.com/activeperl/downloads))
-* [Python 2](https://www.python.org/downloads/)
+* [Python](https://www.python.org/downloads/)
 * VC++ core desktop features and tools (get through [Visual Studio Installer](https://visualstudio.microsoft.com/vs/))
 * [NASM](https://www.nasm.us/)
 
