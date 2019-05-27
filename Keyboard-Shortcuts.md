@@ -13,18 +13,26 @@
         <td colspan="2">Ctrl+O</td>
     </tr>
     <tr>
-        <td>Next File</td>
-        <td colspan="4">→</td>
+        <td>First File</td>
+        <td colspan="4">Home</td>
     </tr>
     <tr>
         <td>Previous File</td>
         <td colspan="4">←</td>
     </tr>
     <tr>
+        <td>Next File</td>
+        <td colspan="4">→</td>
+    </tr>
+    <tr>
+        <td>Last File</td>
+        <td colspan="4">End</td>
+    </tr>
+    <tr>
         <td>Paste</td>
-        <td>Ctrl+V</td>
-        <td>⌘V</td>
-        <td colspan="2">Ctrl+V</td>
+        <td>Ctrl+V, Shift+Ins</td>
+        <td>⌘V, Ctrl+Y</td>
+        <td colspan="2">Ctrl+V, F18, Shift+Ins</td>
     </tr>
     <tr>
         <td>Rotate Right</td>
@@ -53,20 +61,20 @@
         <td colspan="2">Ctrl+0</td>
     </tr>
     <tr>
-        <td>Flip Horizontally</td>
+        <td>Mirror</td>
         <td colspan="4">F</td>
     </tr>
     <tr>
-        <td>Flip Vertically</td>
+        <td>Flip</td>
         <td>Ctrl+F</td>
         <td>⌘F</td>
         <td colspan="2">Ctrl+F</td>
     </tr>
     <tr>
         <td>Full Screen</td>
-        <td>F11</td>
+        <td>F11, Alt+Enter</td>
         <td>⌃⌘F</td>
-        <td>Ctrl+Shift+F</td>
+        <td>F11, Ctrl+Shift+F</td>
         <td>Ctrl+F11</td>
     </tr>
     <tr>
@@ -114,4 +122,4 @@
     </tr>
 </table>
 
-#### Updated as of qView 1.0
+#### Updated as of qView 2.0
