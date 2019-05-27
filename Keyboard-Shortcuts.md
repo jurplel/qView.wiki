@@ -31,7 +31,7 @@
     <tr>
         <td>Paste</td>
         <td>Ctrl+V, Shift+Ins</td>
-        <td>⌘V, Ctrl+Y</td>
+        <td>⌘V, ⌃Y</td>
         <td colspan="2">Ctrl+V, F18, Shift+Ins</td>
     </tr>
     <tr>
