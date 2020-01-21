@@ -1,3 +1,5 @@
+### This page is now obsolete due to keyboard shortcuts being listed in the preferences menu in version 3.0 or greater
+
 <table>
     <tr>
         <td>Action</td>
