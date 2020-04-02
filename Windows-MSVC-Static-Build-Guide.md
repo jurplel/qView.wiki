@@ -1,3 +1,8 @@
+# Disclaimer
+**If you don't know if you need to do this, you probably don't.**
+
+This is for statically building qView, which requires a lot more time than the regular build. For the regular build, just use Qt Creator and it will work fine.
+
 # Prerequisites
 ### Downloads
 * [Git for windows](https://git-scm.com/downloads)
