@@ -1,5 +1,5 @@
 # Disclaimer
-**If you don't know if you need to do this, you probably don't.**
+**If you don't know if you need to do this, you probably don't. I actually don't even build qView like this anymore, so this guide is just here for no reason now, I guess.**
 
 This is for statically building qView, which requires a lot more time than the regular build. For the regular build, just use Qt Creator and it will work fine.
 
